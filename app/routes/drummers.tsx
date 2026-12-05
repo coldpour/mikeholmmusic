@@ -320,6 +320,47 @@ const mediaItems: readonly MediaItem[] = [
     ],
     permalink: "https://www.instagram.com/reel/DMYk7emhSEc/",
   },
+  {
+    type: "youtube",
+    id: "jose-pasillas-circles",
+    drummer: "José Pasillas",
+    title: "Incubus — Circles (The Morning View Sessions)",
+    annotation: [
+      "One of my favorite things about José Pasillas is how much groove he brings to heavier rock music. He has a really creative style, mixing funky beats with busy hi-hat work and unexpected fills. “Circles” is a great example of how he can play with a ton of energy and complexity without losing the groove. His parts are just as fun to listen to as they are to play.",
+    ],
+    videoId: "nbVet-Z5sng",
+    startSeconds: 718,
+  },
+  {
+    type: "youtube",
+    id: "mike-calabrese-hypotheticals",
+    drummer: "Mike Calabrese",
+    title: "Lake Street Dive — Hypotheticals (Live from Phantom Studios)",
+    annotation: [
+      "Mike Calabrese is one of those drummers who makes everything feel good. He's got a great pocket, a light touch, and a knack for playing exactly what the song needs. I love the little details in his playing and how well he locks in with the bass. “Hypotheticals” is a perfect example of how a great drummer can make a song feel effortlessly funky without overplaying.",
+    ],
+    videoId: "pWFaKidyD70",
+  },
+  {
+    type: "youtube",
+    id: "dominic-howard-hysteria",
+    drummer: "Dominic Howard",
+    title: "Muse — Hysteria (Live at Wembley)",
+    annotation: [
+      "I love the energy and intensity Dominic Howard brings to Muse. He's got a powerful rock sound but also a really creative approach to building drum parts. “Hysteria” is a great example of how he locks in with a ridiculously good bass line while adding his own personality through fills, accents, and cymbal work. His playing makes an already huge-sounding song feel even bigger.",
+    ],
+    videoId: "KwhjlNvF-4Q",
+  },
+  {
+    type: "youtube",
+    id: "henry-conerway-when-its-this-good",
+    drummer: "Henry Conerway III",
+    title: "Mykal Kilgore — When It’s This Good (Live on the Innanets!)",
+    annotation: [
+      "What I love about Henry Conerway III is how effortlessly he blends jazz, soul, and funk into his playing. He's got a great feel and a really natural sense of groove. “When It's This Good” has such an infectious Afrobeat-inspired rhythm that it's almost impossible to sit still while listening to it. I love how much movement and energy the drums bring to the song without getting in the way of the vocals.",
+    ],
+    videoId: "ouI7lBcKObU",
+  },
 ];
 
 function shuffled<T>(items: readonly T[]) {
