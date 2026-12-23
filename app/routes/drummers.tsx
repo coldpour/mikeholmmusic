@@ -371,6 +371,16 @@ const mediaItems: readonly MediaItem[] = [
     ],
     permalink: "https://www.instagram.com/reel/DhNc28hk3xF/",
   },
+  {
+    type: "instagram",
+    id: "tom-muller-instagram-reel",
+    drummer: "Tom Muller",
+    title: "Instagram reel",
+    annotation: [
+      "His playing is so clean. The fills are epic, and the music is fast and hard and fun.",
+    ],
+    permalink: "https://www.instagram.com/reel/DLNNBqsRpBB/",
+  },
 ];
 
 function shuffled<T>(items: readonly T[]) {
