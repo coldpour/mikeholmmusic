@@ -221,6 +221,28 @@ const mediaItems: readonly MediaItem[] = [
   },
   {
     type: "youtube",
+    id: "petar-janjic-team-sports",
+    drummer: "Petar Janjic",
+    title: "Cory Wong — Team Sports (The Power Station Tour Live)",
+    annotation: [
+      "Petar starts the solo at 2:13 and takes his time building the tension. I love the little nod to Clyde Stubblefield’s groove on James Brown’s “Funky Drummer” before he lets loose and shows just how virtuosic he is.",
+      "“Home,” from the same live album, has another epic drum solo. Listen for Petar quoting a Carter Beauford solo.",
+    ],
+    links: [
+      {
+        label: "Listen to Team Sports at 2:13 on YouTube",
+        href: "https://www.youtube.com/watch?v=99xBrHt20ig&t=133s",
+      },
+      {
+        label: "Listen to Home (The Power Station Tour Live)",
+        href: "https://www.youtube.com/watch?v=Yk7xcxIVY4A",
+      },
+    ],
+    videoId: "99xBrHt20ig",
+    startSeconds: 133,
+  },
+  {
+    type: "youtube",
     id: "jordan-rose-funky-duck",
     drummer: "Jordan Rose",
     title: "Vulfpeck — Funky Duck",
