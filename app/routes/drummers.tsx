@@ -361,6 +361,16 @@ const mediaItems: readonly MediaItem[] = [
     ],
     videoId: "ouI7lBcKObU",
   },
+  {
+    type: "instagram",
+    id: "frank-wang-instagram-reel",
+    drummer: "Frank Wang",
+    title: "Instagram reel",
+    annotation: [
+      "I love Frank’s double hi-hat setup and the way he uses a kick drum as a floor tom. He makes that clap stack sound huge, and I love the bongos and those washy cymbals. The fill at 0:20 is so tasty.",
+    ],
+    permalink: "https://www.instagram.com/reel/DhNc28hk3xF/",
+  },
 ];
 
 function shuffled<T>(items: readonly T[]) {
