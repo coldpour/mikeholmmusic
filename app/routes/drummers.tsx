@@ -381,6 +381,16 @@ const mediaItems: readonly MediaItem[] = [
     ],
     permalink: "https://www.instagram.com/reel/DLNNBqsRpBB/",
   },
+  {
+    type: "instagram",
+    id: "haze-amaze-instagram-reel",
+    drummer: "Haze Amaze",
+    title: "Instagram reel",
+    annotation: [
+      "I love how happy he is playing the drums. This is one of the best “big rock finishes” I’ve ever seen. Just epic, clean playing.",
+    ],
+    permalink: "https://www.instagram.com/reel/Ddb0JerBdHM/",
+  },
 ];
 
 function shuffled<T>(items: readonly T[]) {
