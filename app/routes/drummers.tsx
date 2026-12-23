@@ -391,6 +391,16 @@ const mediaItems: readonly MediaItem[] = [
     ],
     permalink: "https://www.instagram.com/reel/Ddb0JerBdHM/",
   },
+  {
+    type: "instagram",
+    id: "willie-b-instagram-reel",
+    drummer: "Willie B",
+    title: "Instagram reel",
+    annotation: [
+      "I absolutely love a busy left hand in a funky groove. So much control over the accents.",
+    ],
+    permalink: "https://www.instagram.com/reel/DgdyN0-udHl/",
+  },
 ];
 
 function shuffled<T>(items: readonly T[]) {
